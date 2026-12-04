@@ -1,7 +1,7 @@
 # 오늘강릉 (Today Gangneung)
 
 RAG (Retrieval-Augmented Generation, 검색 증강 생성) 기반 강릉 특화 대화형 관광 서비스 프로토타입입니다.
-강원대학교 팀 **쇄파(Breaking Wave)**가 2026 AI 라운지 「마이 AI 랩」 프로젝트로 개발했습니다.
+강원대학교 팀 쇄파(Breaking Wave)가 2026 AI 라운지 「마이 AI 랩」 프로젝트로 개발했습니다.
 
 - 시연 페이지: https://claude.ai/artifact/MKUGkSDkiwoCoFamtayZRu
 
